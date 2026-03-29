@@ -1,0 +1,6 @@
+{
+    "explorer.sortOrder": "modified",
+    "explorer.fileNesting.enabled": true,
+    "github.copilot.enable": {"*": false},
+    "chat.disableAIFeatures": true
+}

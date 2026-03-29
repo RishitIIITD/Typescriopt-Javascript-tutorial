@@ -1,0 +1,20 @@
+<!-- Scripts can be placed in both <body> or in the <head> section of an HTML page -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- A JavaScript function is placed in the <head> section of an HTML page -->
+    <!-- The function is called when a button is clicked. -->
+    <script>
+      function myFunction() {
+        document.getElementById("demo").innerHTML = "Paragraph changed.";
+      }
+    </script>
+  </head>
+
+  <body>
+    <h2>Demo JavaScript in Head</h2>
+
+    <p id="demo">Original Paragraph</p>
+    <button type="button" onclick="myFunction()">Try it</button>
+  </body>
+</html>

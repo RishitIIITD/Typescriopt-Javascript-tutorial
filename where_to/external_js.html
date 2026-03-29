@@ -1,0 +1,31 @@
+<!-- Scripts can also be placed in external files.
+External scripts are useful when the same code is used in many different web pages. -->
+
+<!DOCTYPE html>
+<html>
+  <body>
+    <h2>Demo External JavaScript</h2>
+
+    <p id="demo">A Paragraph.</p>
+
+    <button type="button" onclick="myFunction()">Try it</button>
+
+    <p>This example links to "myScript.js".</p>
+    <p>(myFunction is stored in "myScript.js")</p>
+
+    <!-- To use an external script, put the name of the script file in the src (source) attribute of the <script> tag. -->
+    <!-- The script will behave as if it was located exactly where the <script> tag is located. -->
+    <!-- External scripts cannot contain <script> tags. -->
+    <script src="my_script.js"></script>
+    <!-- An external script can be referenced in 3 different ways: -->
+
+    <!-- 1. With a full URL (a full web address) -->
+    <!-- <script src="https://www.w3schools.com/js/myScript.js"></script> -->
+
+    <!-- 2. With a file path (like /js/) -->
+    <!-- <script src="/js/myScript.js"></script> -->
+
+    <!-- 3. Without any path -->
+    <!-- <script src="myScript.js"></script> -->
+  </body>
+</html>

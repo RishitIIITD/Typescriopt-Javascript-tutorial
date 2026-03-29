@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <h2>Demo JavaScript in Body</h2>
+
+    <p id="demo">Original Paragraph</p>
+
+    <button type="button" onclick="myFunction()">Try it</button>
+
+    <!-- A JavaScript function is placed in the <body> section of an HTML page -->
+    <!-- The function is called when a button is clicked. -->
+    <script>
+      function myFunction() {
+        document.getElementById("demo").innerHTML = "Paragraph changed.";
+      }
+    </script>
+    <!-- Placing scripts at the bottom of the <body> element improves the display speed,-->
+    <!-- because script interpretation slows down the display.-->
+  </body>
+</html>
